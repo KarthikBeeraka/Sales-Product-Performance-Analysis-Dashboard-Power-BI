@@ -2,6 +2,7 @@
 
 📌 Project Overview
 An interactive Power BI dashboard designed to analyze sales performance, product trends, customer behavior, regional performance, product returns, and payment patterns. The project helps businesses make data-driven decisions through dynamic KPIs and interactive visualizations.
+
 🎯 Project Objectives
 - Monitor overall sales performance.
 - Identify top-performing products and regions.
@@ -9,20 +10,25 @@ An interactive Power BI dashboard designed to analyze sales performance, product
 - Track product returns and sales trends.
 - Evaluate salesperson and store performance.
 - Understand payment preferences.
+
 🛠️ Tools & Technologies
 - Microsoft Power BI Desktop
 - DAX
 - Data Modeling
 - Data Visualization
 - Interactive Slicers and Filters
+
 📈 Dashboard Overview
+
 1️⃣ Sales Performance Dashboard
+
 Key KPIs:
 - Total Sales: 4.38M
 - Total Orders: 2K
 - Total Quantity: 16K
 - Average Order Value: 2.92K
 - Highest Sale: 11.08K
+
 Visualizations:
 - Monthly Sales Trend – Line Chart
 - Sales by Region – Bar Chart
@@ -30,12 +36,15 @@ Visualizations:
 - Sales by Category – Donut Chart
 - Sales by Salesperson – Treemap
 Slicers: Year, Region, Product and Customer Type.
+
 2️⃣ Product & Customer Analysis Dashboard
+
 Key KPIs:
 - Total Products: 7
 - Average Discount: 0.07
 - Average Order Value: 2.92K
 - Total Quantity: 16K
+
 Visualizations:
 - Total Sales & Quantity – Combo Chart
 - Returned Products – Bar Chart
@@ -43,6 +52,7 @@ Visualizations:
 - Quantity by Payment Mode – Donut Chart
 - Quantity by Store – Column Chart
 Slicers: Product, Region, Payment Method and Store Location.
+
 💡 Key Business Insights
 - Tablet, Laptop and Printer recorded the highest displayed product sales.
 - North region generated the highest sales.
@@ -50,6 +60,7 @@ Slicers: Product, Region, Payment Method and Store Location.
 - Tablet had the highest product quantity.
 - Store D recorded the highest quantity.
 Insights are based on the unfiltered dashboard screenshots.
+
 📚 Skills Demonstrated
 - Data Analysis
 - Business Intelligence
@@ -59,6 +70,7 @@ Insights are based on the unfiltered dashboard screenshots.
 - Interactive Dashboard Design
 - Analytical Thinking
 - Data-Driven Decision-Making
+
 🖼️ Dashboard Screenshots
 Sales Performance Dashboard
 <img width="940" height="530" alt="image" src="https://github.com/user-attachments/assets/4ad4441b-639b-473e-960f-518c89862c7a" />
