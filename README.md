@@ -1,4 +1,5 @@
 📊 Sales & Product Performance Dashboard | Power BI
+
 📌 Project Overview
 An interactive Power BI dashboard designed to analyze sales performance, product trends, customer behavior, regional performance, product returns, and payment patterns. The project helps businesses make data-driven decisions through dynamic KPIs and interactive visualizations.
 🎯 Project Objectives
